@@ -1,6 +1,6 @@
 CREATE TABLE pais (
     id INT AUTO_INCREMENT PRIMARY KEY,
-    nombres VARCHAR(100) NOT NULL
+    nombre VARCHAR(100) NOT NULL
 ) ENGINE=InnoDB;
 
 CREATE TABLE departamento (
